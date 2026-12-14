@@ -39,5 +39,7 @@ Los materiales se publican bajo licencia [Creative Commons Reconocimiento-NoCome
 ## Autora
 
 Laura Oliva Rodríguez
+
 Departamento de Contabilidad y Economía Financiera, Universidad de Sevilla
+
 ORCID: [0000-0002-4466-3223](https://orcid.org/0000-0002-4466-3223)
