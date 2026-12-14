@@ -8,10 +8,17 @@ Este repositorio reúne casos prácticos resueltos y plantillas para la asignatu
 
 | Carpeta | Qué incluye |
 |---|---|
-| `casos-practicos/` | Enunciados y soluciones, organizados por tema |
-| `plantillas/` | Hojas de cálculo para practicar asientos, libro mayor, balance y cuenta de pérdidas y ganancias |
+| `casos-practicos/` | Casos prácticos con su solución, organizados por tema |
+| `plantillas/` | Hojas de cálculo para practicar el registro contable |
 
-Cada tema tiene su propia carpeta con el enunciado y la solución por separado, para que se pueda intentar el ejercicio antes de consultar la respuesta.
+Los casos siguen a una misma empresa ficticia, Material de Oficina Alameda, S.L., a lo largo del ejercicio. Cada caso tiene su propia carpeta con el enunciado y la solución por separado, para que se pueda intentar el ejercicio antes de consultar la respuesta.
+
+| Caso | Tema | Contenido |
+|---|---|---|
+| [Caso 1](casos-practicos/caso-01-inventario-y-balance/enunciado.md) | Tema 2. El balance | Clasificación de elementos patrimoniales, balance de situación y fondo de maniobra |
+| [Caso 2](casos-practicos/caso-02-diario-mayor-comprobacion/enunciado.md) | Tema 3. Instrumentos contables | Asiento de apertura, libro diario, libro mayor y balance de comprobación |
+
+La plantilla `plantilla-diario-y-comprobacion.xlsx` permite anotar asientos en el libro diario, avisa si un asiento no cuadra y calcula sola el balance de comprobación de sumas y saldos.
 
 ## A quién va dirigido
 
