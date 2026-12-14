@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si usas estos materiales, cítalos como se indica a continuación."
+title: "Fundamentos de Contabilidad: materiales abiertos"
+authors:
+  - family-names: "Oliva Rodríguez"
+    given-names: "Laura"
+    orcid: "https://orcid.org/0000-0002-4466-3223"
+    affiliation: "Universidad de Sevilla"
+repository-code: "https://github.com/loliva7/fundamentos-contabilidad"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - contabilidad financiera
+  - Plan General de Contabilidad
+  - casos prácticos
+  - material docente abierto
