@@ -12,9 +12,9 @@ Material de Oficina Alameda, S.L. es una pequeña empresa de Sevilla que vende m
 
 A 1 de enero de 2027, el inventario de la empresa recoge los siguientes elementos:
 
-1. Un local comercial donde se encuentra la tienda, valorado en 120.000 €. De ese importe, 40.000 € corresponden al suelo y 80.000 € al edificio.
+1. Un local comercial donde se encuentra la tienda, comprado en diciembre de 2026 por 120.000 €. De ese importe, 40.000 € corresponden al suelo y 80.000 € al edificio.
 2. Estanterías, mostrador y mesas de la tienda, adquiridos por 12.000 €. Hasta la fecha se han amortizado 2.400 €.
-3. Dos ordenadores y una impresora, adquiridos por 3.000 €.
+3. Dos ordenadores y una impresora, adquiridos en diciembre de 2026 por 3.000 €.
 4. Una furgoneta de reparto, adquirida por 18.000 €. Hasta la fecha se han amortizado 4.000 €.
 5. Mercaderías en el almacén (folios, cuadernos, archivadores, tóner, etc.) por 15.000 €.
 6. Facturas pendientes de cobro a clientes por 6.500 €.

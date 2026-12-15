@@ -17,6 +17,9 @@ Los casos siguen a una misma empresa ficticia, Material de Oficina Alameda, S.L.
 |---|---|---|
 | [Caso 1](casos-practicos/caso-01-inventario-y-balance/enunciado.md) | Tema 2. El balance | Clasificación de elementos patrimoniales, balance de situación y fondo de maniobra |
 | [Caso 2](casos-practicos/caso-02-diario-mayor-comprobacion/enunciado.md) | Tema 3. Instrumentos contables | Asiento de apertura, libro diario, libro mayor y balance de comprobación |
+| [Caso 3](casos-practicos/caso-03-ingresos-gastos-resultado/enunciado.md) | Tema 4. Ingresos, gastos y resultados | Gastos de personal y servicios, venta de inmovilizado, resultados financieros y cuenta de pérdidas y ganancias |
+| [Caso 4](casos-practicos/caso-04-existencias-iva/enunciado.md) | Tema 5. Existencias | Compras y ventas de mercaderías, devoluciones, rappels, descuentos, liquidación del IVA y margen bruto |
+| [Caso 5](casos-practicos/caso-05-regularizacion-cierre/enunciado.md) | Tema 6. Regularización y cierre | Amortizaciones, periodificaciones, deterioros, impuesto sobre beneficios, cuentas anuales, cierre y reparto del resultado |
 
 La plantilla `plantilla-diario-y-comprobacion.xlsx` permite anotar asientos en el libro diario, avisa si un asiento no cuadra y calcula sola el balance de comprobación de sumas y saldos.
 
