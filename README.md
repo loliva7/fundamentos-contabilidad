@@ -38,7 +38,7 @@ Si encuentras un error o tienes una sugerencia, abre una *issue* en este reposit
 
 Si usas estos materiales en tu docencia o en un trabajo, cítalos así:
 
-Oliva Rodríguez, L. (2026). *Fundamentos de Contabilidad: materiales abiertos* [Material docente]. Universidad de Sevilla. https://github.com/loliva7/fundamentos-contabilidad
+Oliva Rodríguez, L. (2026). *Fundamentos de Contabilidad: materiales abiertos* (Versión 1.0) [Material docente]. Zenodo. https://doi.org/10.5281/zenodo.25233678
 
 También puedes usar el botón **Cite this repository** que aparece en la columna derecha.
 
@@ -53,3 +53,6 @@ Laura Oliva Rodríguez
 Departamento de Contabilidad y Economía Financiera, Universidad de Sevilla
 
 ORCID: [0000-0002-4466-3223](https://orcid.org/0000-0002-4466-3223)
+
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25233678.svg)](https://doi.org/10.5281/zenodo.25233678)
